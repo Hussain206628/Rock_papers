@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors | Hussain’s Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+  <div class="theme-toggle">
+    <button id="theme-btn">🌙</button>
+  </div>
+
+  <div class="game-container">
+    <h1>✊ Rock • Paper • Scissors ✋</h1>
+
+    <div class="board">
+      <!-- Player Side -->
+      <div class="side">
+        <h2>You</h2>
+        <div class="display" id="player-display">❔</div>
+        <div class="choices">
+          <div class="choice" data-choice="rock">✊</div>
+          <div class="choice" data-choice="paper">✋</div>
+          <div class="choice" data-choice="scissors">✌️</div>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="result-box">
+        <h2 id="result-text">Make your move!</h2>
+      </div>
+
+      <!-- AI Side -->
+      <div class="side">
+        <h2>AI</h2>
+        <div class="display" id="computer-display">❔</div>
+      </div>
+    </div>
+
+    <div class="scoreboard">
+      <p>🧍 You: <span id="player-score">0</span></p>
+      <p>🤖 AI: <span id="computer-score">0</span></p>
+    </div>
+
+    <button id="reset-btn">🔄 Restart Game</button>
+  </div>
+
+  <!-- Game Over Modal -->
+  <div id="game-over-modal" class="modal">
+    <div class="modal-content">
+      <h2 id="winner-text">🎉 You Win!</h2>
+      <button id="play-again-btn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
